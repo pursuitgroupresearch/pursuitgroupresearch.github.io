@@ -1,5 +1,8 @@
 # News items, newest first. Leave url blank if there is nothing to link to yet.
 # kind is a short label such as Group, Publication, Trial or Award.
+# The first item is shown large. It can have a photo (image and image_alt) and
+# a link label (link_label) for the button under it. The next three are listed
+# beside it, and the rest appear under "All news".
 
 - when: Nov 2026
   kind: Award
@@ -7,10 +10,12 @@
   summary: >-
     Bijan Teja and Michael Sklar won the Mitchell Award for Health System
     Innovation for AI Compass, our AI tool that tracks ICU patients' data in
-    real time and alerts the care team when a patient's risk rises. Select the
-    headline to watch their entry video.
+    real time and alerts the care team when a patient's risk rises.
   source: St. Michael's Hospital Foundation
   url: https://www.youtube.com/watch?v=k3-zOheFrfg
+  image: https://i.ytimg.com/vi/k3-zOheFrfg/maxresdefault.jpg
+  image_alt: Bijan Teja and Michael Sklar in scrubs on a glass-roofed hospital bridge, from their Angels Den video
+  link_label: Watch the entry video
 
 - when: Oct 2026
   kind: Group

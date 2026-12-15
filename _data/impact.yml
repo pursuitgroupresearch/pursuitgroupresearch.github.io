@@ -1,0 +1,19 @@
+# Figures in the "Our impact" band, shown in the order listed.
+# Figures from Bijan's email of November 16, 2026, combined across the four co-leads.
+# value: the big number; label: the short word under it; note: the line under the coral rule.
+
+- value: "190+"
+  label: Publications
+  note: peer-reviewed papers from our investigators
+
+- value: "$2.4M"
+  label: In funding
+  note: research funding awarded
+
+- value: "20+"
+  label: Trainees
+  note: students, residents and fellows supervised
+
+- value: "50+"
+  label: Institutions
+  note: collaborating universities and hospitals

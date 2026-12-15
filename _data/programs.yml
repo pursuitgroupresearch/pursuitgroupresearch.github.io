@@ -1,8 +1,18 @@
 # Research programs, shown as cards in the order listed.
+# Selecting a card opens a window with the summary and the example studies.
+# card_title and note are the short lines on the card itself.
+# Each card shows either a drawing (graphic: a file in the _includes folder)
+# or a photo (image: a file in the assets folder or a web address, with
+# image_position to choose which part of the photo shows). tone: light gives a drawing a light
+# background instead of the dark one.
 
 - id: trials
   channel: Trials
   title: Pragmatic and platform trials
+  card_title: Pragmatic and platform trials
+  note: REMAP-CAP and PRACTICAL
+  graphic: focus-trials.svg
+  tone: light
   summary: >-
     We help lead international adaptive platform trials, including REMAP-CAP
     and PRACTICAL, where we lead work on corticosteroids such as fludrocortisone
@@ -15,6 +25,9 @@
 - id: data
   channel: Data
   title: Target trial emulation in ICU databases
+  card_title: Target trial emulation
+  note: Large ICU databases such as MIMIC and eICU
+  graphic: focus-data.svg
   summary: >-
     When a trial is not yet feasible, we emulate one. Most of our students lead
     projects in large public ICU databases such as MIMIC and eICU, using causal
@@ -27,6 +40,10 @@
 - id: practice
   channel: Practice
   title: Implementation and health systems
+  card_title: Implementation and health systems
+  note: Peripheral vasopressors, central lines, sedation
+  image: https://images.unsplash.com/photo-1563233269-7e86880558a7?auto=format&fit=crop&w=900&q=75
+  image_position: 55% 50%
   summary: >-
     We work with clinicians and hospitals to put evidence into practice. Our
     team led Unity Health Toronto's move to starting vasopressors through
@@ -40,6 +57,10 @@
 - id: ai
   channel: AI
   title: AI and clinical decision support
+  card_title: AI and clinical decision support
+  note: AI Compass at St. Michael's Hospital
+  image: https://images.unsplash.com/photo-1781710524270-f0751ed0c32e?auto=format&fit=crop&w=900&q=75
+  image_position: 45% 50%
   summary: >-
     We are building AI Compass, an AI decision-support tool for the ICU, at
     St. Michael's Hospital. It is designed to warn teams early and to admit
